@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>นักสืบวิทย์ ป.2 – Science Detectives P2</title>
+  <meta name="claude:search" content="A science learning app for children in Thai Pathom 2 (grade 2), in Thai and English, set in a rainy-season garden with a gecko, a buffalo calf and a firefly. Children watch cartoons, dip and mix materials in a virtual lab, hunt with a magnifying glass, play sorting and detective games, get workbook hints page by page, and sit mid-year and end-of-year mock tests with every answer explained.">
+  <meta name="theme-color" content="#17323b">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="top" id="top"></header>
+  <main id="view"><p class="loading">กำลังเปิดห้องแล็บ… Opening the lab…</p></main>
+  <nav class="tabs" id="tabs"></nav>
+  <div id="layer"></div>
+
+  <!-- Core: helpers, pictures, question kinds -->
+  <script src="js/core.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/questions.js"></script>
+
+  <!-- Content: one set of files per textbook -->
+  <script src="js/books/book1-facts.js"></script>
+  <script src="js/books/book1-unit1.js"></script>
+  <script src="js/books/book1-unit2.js"></script>
+  <script src="js/books/book1.js"></script>
+  <script src="js/books/book2.js"></script>
+  <script src="js/exam.js"></script>
+
+  <!-- Screens -->
+  <script src="js/sound.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/screens/cartoon.js"></script>
+  <script src="js/screens/practice.js"></script>
+  <script src="js/screens/tests.js"></script>
+  <script src="js/screens/workbook.js"></script>
+  <script src="js/screens/games.js"></script>
+  <script src="js/screens/lab.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
